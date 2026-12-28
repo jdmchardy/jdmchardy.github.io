@@ -32,7 +32,7 @@
 <main id="main" class="wrap full tool">
 <h1>Shock-wave simulations</h1>
 <p class="lead">A powerful laser can squeeze a sliver of metal to pressures found inside planets, for a few billionths of a second. I write programs, known as hydrocodes, that work out what happens inside it. They help plan an experiment before the day, and explain the measurements afterwards.</p>
-<p class="links"><a href="#one">Along one line</a><a href="#two">In two dimensions</a><a href="#three">When it breaks apart</a><a href="#access">Ask for access</a></p>
+<p class="links"><a href="#one">Along one line</a><a href="#two">In two dimensions</a><a href="#cell">In a diamond anvil cell</a><a href="#three">When it breaks apart</a><a href="#access">Ask for access</a></p>
 
 <section id="one">
 <h2>TRACE: along one line</h2>
@@ -71,6 +71,19 @@
 <figure class="wide">
   <video src="/images/hydrocodes/spot.mp4" poster="/images/hydrocodes/spot.webp" width="1202" height="776" controls muted loop playsinline preload="none" aria-label="A simulation of plastic and titanium layers pushed down by 50 GPa over a round spot. A shock runs through both, then the layers bulge out and the titanium starts to split."></video>
   <figcaption>The same plastic (Kapton) and titanium, pushed at 50 GPa over a spot a quarter of a millimetre wide. The shock leaves the back of the titanium just before 9 ns. The pale band that then opens inside it, in the lower panel, is metal being pulled apart.</figcaption>
+</figure>
+</section>
+
+<section id="cell">
+<h2>Inside a diamond anvil cell</h2>
+<p>In many of my experiments, a sample is squeezed between two diamonds and then heated by an X-ray laser. Here a copper foil 5 µm thick sits in salt at 50 GPa, about half a million times atmospheric pressure.</p>
+<figure class="wide">
+  <video src="/images/hydrocodes/cell-pulse.mp4" poster="/images/hydrocodes/cell-pulse.webp" width="1200" height="630" controls muted loop playsinline preload="none" aria-label="A diamond anvil cell seen from the side. An X-ray pulse heats the middle of a copper foil, and rings of pressure spread from it through the salt and into the diamonds."></video>
+  <figcaption>One pulse of 60 µJ. The middle of the foil jumps to about 2,400 K before it has time to expand, so its pressure rises by about 15 GPa. That sends waves out into the diamonds, and after a few nanoseconds the cell is back near 50 GPa. The metal itself hardly moves.</figcaption>
+</figure>
+<figure class="wide">
+  <video src="/images/hydrocodes/cell-train.mp4" poster="/images/hydrocodes/cell-train.webp" width="1200" height="630" controls muted loop playsinline preload="none" aria-label="The same cell over two microseconds. Five X-ray pulses heat the foil one after another, and a graph shows its hottest point stepping up with each."></video>
+  <figcaption>Five weaker pulses, 443 billionths of a second apart, a rate the European XFEL can run at. The foil cools between them but never fully, so each peak is hotter than the last: about 1,200 K after the first and 1,600 K after the fifth. This one follows the flow of heat alone, with the metal held still.</figcaption>
 </figure>
 </section>
 
