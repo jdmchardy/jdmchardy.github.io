@@ -1,0 +1,653 @@
+[
+ {
+  "year": 2026,
+  "date": "2026-12-15",
+  "kind": "paper",
+  "title": "Iron spin crossover in ferropericlase and its effect on lower-mantle thermal conductivity",
+  "venue": "Nature Communications",
+  "doi": "10.1038/s41467-026-80037-2",
+  "lead": [
+   "A. F. Goncharov",
+   "I. Chuvashova",
+   "E. Edmund"
+  ],
+  "position": 13,
+  "authors": 32
+ },
+ {
+  "year": 2026,
+  "date": "2026-12-01",
+  "kind": "paper",
+  "title": "Single-pulse X-ray diffraction during shock compression at the European XFEL: quantitative Rietveld, stress, texture and kinetics analysis",
+  "venue": "Journal of Applied Crystallography",
+  "doi": "10.1107/s1600576726009775",
+  "lead": [
+   "H. Ginestet",
+   "A. Chakraborti",
+   "S. Merkel"
+  ],
+  "position": 54,
+  "authors": 107
+ },
+ {
+  "year": 2026,
+  "date": "2026-11-17",
+  "kind": "paper",
+  "title": "Phase diagram of Cu based on x-ray heating and ab initio simulations",
+  "venue": "Physical Review B",
+  "doi": "10.1103/hjv1-lxr2",
+  "lead": [
+   "A. Dewaele",
+   "F. Bottin",
+   "R. Béjaud"
+  ],
+  "position": 25,
+  "authors": 38
+ },
+ {
+  "year": 2026,
+  "date": "2026-09-01",
+  "kind": "paper",
+  "title": "Structure of niobium to 365 GPa using ultrafast x-ray diffraction and shock compression",
+  "venue": "Physical Review B",
+  "doi": "10.1103/tlxw-bfx4",
+  "lead": [
+   "C. M. Lonsdale",
+   "J. D. McHardy",
+   "C. V. Storm"
+  ],
+  "position": 2,
+  "authors": 100
+ },
+ {
+  "year": 2026,
+  "date": "2026-08-10",
+  "kind": "paper",
+  "title": "Observation of body-centered cubic iron above 200 gigapascals",
+  "venue": "Physical Review B",
+  "doi": "10.1103/kxnf-6c5y",
+  "lead": [
+   "Z. Konôpková",
+   "E. Edmund",
+   "O. B. Ball"
+  ],
+  "position": 25,
+  "authors": 37
+ },
+ {
+  "year": 2026,
+  "date": "2026-08-05",
+  "kind": "preprint",
+  "title": "Nanosecond timescale plasticity in shock-compressed polycrystalline MgO: evidence for transition in mechanism above 100 GPa",
+  "venue": "arXiv",
+  "doi": "10.48550/arxiv.2608.04649",
+  "lead": [
+   "A. Chakraborti",
+   "H. Ginestet",
+   "F. Bertrand"
+  ],
+  "position": 41,
+  "authors": 83
+ },
+ {
+  "year": 2026,
+  "date": "2026-07-17",
+  "kind": "paper",
+  "title": "Crystal structures of ytterbium to 293 GPa",
+  "venue": "Physical Review B",
+  "doi": "10.1103/dv9c-y18p",
+  "lead": [
+   "C. V. Storm",
+   "J. D. McHardy",
+   "C. M. Lonsdale"
+  ],
+  "position": 2,
+  "authors": 5
+ },
+ {
+  "year": 2026,
+  "date": "2026-07-07",
+  "kind": "paper",
+  "title": "Broadening and displacement of x-ray powder diffraction lines under nonhydrostatic stress: Cubic, hexagonal, and tetragonal materials",
+  "venue": "Journal of Applied Physics",
+  "doi": "10.1063/5.0328151",
+  "lead": [
+   "J. D. McHardy",
+   "C. M. Lonsdale",
+   "C. V. Storm"
+  ],
+  "position": 1,
+  "authors": 6
+ },
+ {
+  "year": 2026,
+  "date": "2026-06-21",
+  "kind": "paper",
+  "title": "Compression rate effects on the Bi-III stability field in dynamic diamond anvil cell XFEL studies of bismuth",
+  "venue": "Communications Materials",
+  "doi": "10.1038/s43246-026-01227-5",
+  "lead": [
+   "E. F. O'Bannon III",
+   "K. Appel",
+   "C. Baehtz"
+  ],
+  "position": 17,
+  "authors": 30
+ },
+ {
+  "year": 2026,
+  "date": "2026-05-18",
+  "kind": "paper",
+  "title": "Phase transitions in Zr to 240 GPa",
+  "venue": "Physical Review B",
+  "doi": "10.1103/zp3m-kjpc",
+  "lead": [
+   "J. D. McHardy",
+   "C. V. Storm",
+   "C. M. Lonsdale"
+  ],
+  "position": 1,
+  "authors": 5
+ },
+ {
+  "year": 2026,
+  "date": "2026-04-08",
+  "kind": "preprint",
+  "title": "Volume Collapse Without a Structural Transition in Shock-Compressed FeO",
+  "venue": "arXiv",
+  "doi": "10.48550/arxiv.2604.06768",
+  "lead": [
+   "C. Crépisson",
+   "T. Stevens",
+   "M. Fitzgerald"
+  ],
+  "position": 64,
+  "authors": 124
+ },
+ {
+  "year": 2026,
+  "date": "2026-01-23",
+  "kind": "paper",
+  "title": "Metrology for femtosecond pulsed x-ray heating in diamond anvil cell experiments at the European XFEL: Revisiting the iron phase diagram up to 150 GPa",
+  "venue": "Journal of Applied Physics",
+  "doi": "10.1063/5.0303953",
+  "lead": [
+   "H. Ginestet",
+   "R. J. Husband",
+   "N. Jaisle"
+  ],
+  "position": 22,
+  "authors": 35
+ },
+ {
+  "year": 2026,
+  "date": "2026-01-02",
+  "kind": "paper",
+  "title": "A closer look under extreme pressure: sub-micron diffraction mapping in a diamond anvil cell",
+  "venue": "High Pressure Research",
+  "doi": "10.1080/08957959.2026.2615094",
+  "lead": [
+   "C. M. Lonsdale",
+   "J. D. McHardy",
+   "C. V. Storm"
+  ],
+  "position": 2,
+  "authors": 6
+ },
+ {
+  "year": 2025,
+  "date": "2025-10-21",
+  "kind": "paper",
+  "title": "X-ray thermal diffuse scattering as a texture-robust temperature diagnostic for dynamically compressed solids",
+  "venue": "Journal of Applied Physics",
+  "doi": "10.1063/5.0295250",
+  "lead": [
+   "P. G. Heighway",
+   "D. J. Peake",
+   "T. Stevens"
+  ],
+  "position": 70,
+  "authors": 122
+ },
+ {
+  "year": 2025,
+  "date": "2025-09-24",
+  "kind": "paper",
+  "title": "Unified High-Pressure Phase-Transition Sequence in the f-Electron Metals: oF16 → oF8 Transition in Terbium",
+  "venue": "Physical Review Letters",
+  "doi": "10.1103/r3zx-k97x",
+  "lead": [
+   "C. V. Storm",
+   "S. E. Finnegan",
+   "J. D. McHardy"
+  ],
+  "position": 3,
+  "authors": 8
+ },
+ {
+  "year": 2025,
+  "date": "2025-09-01",
+  "kind": "paper",
+  "title": "Experimental signatures of interstitial electron density in transparent dense sodium",
+  "venue": "Communications Materials",
+  "doi": "10.1038/s43246-025-00925-w",
+  "lead": [
+   "C. V. Storm",
+   "S. Racioppi",
+   "M. J. Duff"
+  ],
+  "position": 4,
+  "authors": 6
+ },
+ {
+  "year": 2025,
+  "date": "2025-07-01",
+  "kind": "paper",
+  "title": "Calibration and characterization of the line-VISAR diagnostic at the HED-HIBEF instrument at the European XFEL",
+  "venue": "Review of Scientific Instruments",
+  "doi": "10.1063/5.0271027",
+  "lead": [
+   "A. Descamps",
+   "T. M. Hutchinson",
+   "R. Briggs"
+  ],
+  "position": 65,
+  "authors": 118
+ },
+ {
+  "year": 2025,
+  "date": "2025-05-21",
+  "kind": "paper",
+  "title": "The structure of liquid carbon elucidated by in situ X-ray diffraction",
+  "venue": "Nature",
+  "doi": "10.1038/s41586-025-09035-6",
+  "lead": [
+   "D. Kraus",
+   "J. Rips",
+   "M. Schörner"
+  ],
+  "position": 76,
+  "authors": 122
+ },
+ {
+  "year": 2025,
+  "date": "2025-04-21",
+  "kind": "paper",
+  "title": "Femtosecond temperature measurements of laser-shocked copper deduced from the intensity of the x-ray thermal diffuse scattering",
+  "venue": "Journal of Applied Physics",
+  "doi": "10.1063/5.0256844",
+  "lead": [
+   "J. S. Wark",
+   "D. J. Peake",
+   "T. Stevens"
+  ],
+  "position": 72,
+  "authors": 125
+ },
+ {
+  "year": 2024,
+  "date": "2024-09-23",
+  "kind": "paper",
+  "title": "Phase transition kinetics of superionic H₂O ice phases revealed by Megahertz X-ray free-electron laser-heating experiments",
+  "venue": "Nature Communications",
+  "doi": "10.1038/s41467-024-52505-0",
+  "lead": [
+   "R. J. Husband",
+   "H. P. Liermann",
+   "J. D. McHardy"
+  ],
+  "position": 3,
+  "authors": 40
+ },
+ {
+  "year": 2024,
+  "date": "2024-09-19",
+  "kind": "paper",
+  "title": "Measurement bias in self-heating x-ray free electron laser experiments from diffraction studies of phase transformation in titanium",
+  "venue": "Journal of Applied Physics",
+  "doi": "10.1063/5.0215908",
+  "lead": [
+   "O. B. Ball",
+   "R. J. Husband",
+   "J. D. McHardy"
+  ],
+  "position": 3,
+  "authors": 38
+ },
+ {
+  "year": 2024,
+  "date": "2024-07-10",
+  "kind": "thesis",
+  "title": "X-ray free-electron laser heating and structural studies in the diamond anvil cell",
+  "venue": "PhD thesis, University of Edinburgh",
+  "doi": "10.7488/era/4694",
+  "lead": [
+   "J. D. McHardy"
+  ],
+  "position": 1,
+  "authors": 1
+ },
+ {
+  "year": 2024,
+  "date": "2024-06-11",
+  "kind": "paper",
+  "title": "The Thermal Conductivity of Bridgmanite at Lower Mantle Conditions Using a Multi‐Technique Approach",
+  "venue": "Journal of Geophysical Research: Solid Earth",
+  "doi": "10.1029/2024jb028823",
+  "lead": [
+   "E. Edmund",
+   "I. Chuvashova",
+   "Z. Konôpková"
+  ],
+  "position": 22,
+  "authors": 39
+ },
+ {
+  "year": 2024,
+  "date": "2024-04-23",
+  "kind": "paper",
+  "title": "Shock compression experiments using the DiPOLE 100-X laser on the high energy density instrument at the European x-ray free electron laser: Quantitative structural analysis of liquid Sn",
+  "venue": "Journal of Applied Physics",
+  "doi": "10.1063/5.0201702",
+  "lead": [
+   "M. G. Gorman",
+   "D. McGonegle",
+   "R. F. Smith"
+  ],
+  "position": 73,
+  "authors": 125
+ },
+ {
+  "year": 2024,
+  "date": "2024-03-21",
+  "kind": "paper",
+  "title": "Thermal equation of state of rhodium to 191 GPa and 2700 K using double-sided flash laser heating in a diamond anvil cell",
+  "venue": "Physical Review B",
+  "doi": "10.1103/physrevb.109.094113",
+  "lead": [
+   "J. D. McHardy",
+   "C. V. Storm",
+   "M. J. Duff"
+  ],
+  "position": 1,
+  "authors": 8
+ },
+ {
+  "year": 2024,
+  "date": "2024-01-08",
+  "kind": "paper",
+  "title": "Diamond precipitation dynamics from hydrocarbons at icy planet interior conditions",
+  "venue": "Nature Astronomy",
+  "doi": "10.1038/s41550-023-02147-x",
+  "lead": [
+   "M. Frost",
+   "R. S. McWilliams",
+   "E. Bykova"
+  ],
+  "position": 28,
+  "authors": 43
+ },
+ {
+  "year": 2024,
+  "date": "2024-01-03",
+  "kind": "paper",
+  "title": "Experimental and computational study of the core-level crossing transition in iridium at high pressure",
+  "venue": "Physical Review B",
+  "doi": "10.1103/physrevb.109.024101",
+  "lead": [
+   "C. V. Storm",
+   "G. A. Woolman",
+   "C. M. Lonsdale"
+  ],
+  "position": 4,
+  "authors": 7
+ },
+ {
+  "year": 2023,
+  "date": "2023-09-05",
+  "kind": "paper",
+  "title": "MHz free electron laser x-ray diffraction and modeling of pulsed laser heated diamond anvil cell",
+  "venue": "Journal of Applied Physics",
+  "doi": "10.1063/5.0149836",
+  "lead": [
+   "N. Jaisle",
+   "D. Cébron",
+   "Z. Konôpková"
+  ],
+  "position": 20,
+  "authors": 50
+ },
+ {
+  "year": 2023,
+  "date": "2023-08-02",
+  "kind": "paper",
+  "title": "Dynamic optical spectroscopy and pyrometry of static targets under optical and x-ray laser heating at the European XFEL",
+  "venue": "Journal of Applied Physics",
+  "doi": "10.1063/5.0142196",
+  "lead": [
+   "O. B. Ball",
+   "C. Prescher",
+   "K. Appel"
+  ],
+  "position": 33,
+  "authors": 54
+ },
+ {
+  "year": 2023,
+  "date": "2023-06-28",
+  "kind": "paper",
+  "title": "The stress state in bismuth to 298 GPa and its use as a pressure transmitting medium and pressure marker at multi-megabar pressures",
+  "venue": "Journal of Applied Physics",
+  "doi": "10.1063/5.0150419",
+  "lead": [
+   "C. V. Storm",
+   "J. D. McHardy",
+   "M. J. Duff"
+  ],
+  "position": 2,
+  "authors": 6
+ },
+ {
+  "year": 2023,
+  "date": "2023-06-15",
+  "kind": "paper",
+  "title": "A MHz X-ray diffraction set-up for dynamic compression experiments in the diamond anvil cell",
+  "venue": "Journal of Synchrotron Radiation",
+  "doi": "10.1107/s1600577523003910",
+  "lead": [
+   "R. J. Husband",
+   "C. Strohm",
+   "K. Appel"
+  ],
+  "position": 36,
+  "authors": 66
+ },
+ {
+  "year": 2023,
+  "date": "2023-01-02",
+  "kind": "paper",
+  "title": "On the creation of thermal equations of state for use in Dioptas",
+  "venue": "High Pressure Research",
+  "doi": "10.1080/08957959.2023.2187294",
+  "lead": [
+   "J. D. McHardy",
+   "C. V. Storm",
+   "M. J. Duff"
+  ],
+  "position": 1,
+  "authors": 5
+ },
+ {
+  "year": 2022,
+  "date": "2022-07-11",
+  "kind": "paper",
+  "title": "Atomistic investigation of cavitation and ablation in tantalum foils under irradiation with x-rays approaching 5 keV",
+  "venue": "Physical Review B",
+  "doi": "10.1103/physrevb.106.024107",
+  "lead": [
+   "M. J. Duff",
+   "P. G. Heighway",
+   "J. D. McHardy"
+  ],
+  "position": 3,
+  "authors": 7
+ },
+ {
+  "year": 2022,
+  "date": "2022-05-09",
+  "kind": "paper",
+  "title": "High-pressure structure of praseodymium revisited: In search of a uniform structural phase sequence for the lanthanide elements",
+  "venue": "Physical Review B",
+  "doi": "10.1103/physrevb.105.174104",
+  "lead": [
+   "S. E. Finnegan",
+   "M. G. Stevenson",
+   "E. J. Pace"
+  ],
+  "position": 5,
+  "authors": 10
+ },
+ {
+  "year": 2021,
+  "date": "2021-06-21",
+  "kind": "paper",
+  "title": "Behavior of rubidium at over eightfold static compression",
+  "venue": "Physical Review B",
+  "doi": "10.1103/physrevb.103.224103",
+  "lead": [
+   "C. V. Storm",
+   "J. D. McHardy",
+   "S. E. Finnegan"
+  ],
+  "position": 2,
+  "authors": 8
+ },
+ {
+  "year": 2021,
+  "date": "2021-04-14",
+  "kind": "paper",
+  "title": "Novel experimental setup for megahertz X-ray diffraction in a diamond anvil cell at the High Energy Density (HED) instrument of the European X-ray Free-Electron Laser (EuXFEL)",
+  "venue": "Journal of Synchrotron Radiation",
+  "doi": "10.1107/s1600577521002551",
+  "lead": [
+   "H. P. Liermann",
+   "Z. Konôpková",
+   "K. Appel"
+  ],
+  "position": 8,
+  "authors": 64
+ },
+ {
+  "year": 2021,
+  "date": "2021-03-25",
+  "kind": "paper",
+  "title": "X-ray Free Electron Laser-Induced Synthesis of ε-Iron Nitride at High Pressures",
+  "venue": "The Journal of Physical Chemistry Letters",
+  "doi": "10.1021/acs.jpclett.1c00150",
+  "lead": [
+   "H. Hwang",
+   "T. Kim",
+   "H. Cynn"
+  ],
+  "position": 32,
+  "authors": 55
+ },
+ {
+  "year": 2019,
+  "date": "2019-08-01",
+  "kind": "paper",
+  "title": "Group-invariant solutions for one dimensional, inviscid hydrodynamics",
+  "venue": "AIP Advances",
+  "doi": "10.1063/1.5097386",
+  "lead": [
+   "J. D. McHardy",
+   "E. J. Albright",
+   "S. D. Ramsey"
+  ],
+  "position": 1,
+  "authors": 4
+ },
+ {
+  "year": 2019,
+  "date": "2019-06-18",
+  "kind": "report",
+  "title": "Application of symmetries to differential equations: symmetry reduction and solution transformation examples",
+  "venue": "Los Alamos National Laboratory report",
+  "doi": "10.2172/1529516",
+  "lead": [
+   "J. D. McHardy"
+  ],
+  "position": 1,
+  "authors": 1
+ },
+ {
+  "year": 2019,
+  "date": "2019-05-22",
+  "kind": "report",
+  "title": "Lie groups of variable cross-section channel flow",
+  "venue": "Los Alamos National Laboratory report",
+  "doi": "10.2172/1523203",
+  "lead": [
+   "J. D. McHardy",
+   "E. D. Clark",
+   "J. H. Schmidt"
+  ],
+  "position": 1,
+  "authors": 4
+ },
+ {
+  "year": 2018,
+  "date": "2018-12-12",
+  "kind": "report",
+  "title": "An introduction to the theory and use of SESAME equations of state",
+  "venue": "Los Alamos National Laboratory report",
+  "doi": "10.2172/1487368",
+  "lead": [
+   "J. D. McHardy"
+  ],
+  "position": 1,
+  "authors": 1
+ },
+ {
+  "year": 2018,
+  "date": "2018-07-17",
+  "kind": "report",
+  "title": "Symmetry Analysis Using Symbolic Computation",
+  "venue": "Los Alamos National Laboratory report",
+  "doi": "10.2172/1460673",
+  "lead": [
+   "E. J. Albright",
+   "J. D. McHardy"
+  ],
+  "position": 2,
+  "authors": 2
+ },
+ {
+  "year": 2018,
+  "date": "2018-05-29",
+  "kind": "report",
+  "title": "Symmetry analysis of differential equations: a primer",
+  "venue": "Los Alamos National Laboratory report",
+  "doi": "10.2172/1487366",
+  "lead": [
+   "E. J. Albright",
+   "J. D. McHardy",
+   "S. D. Ramsey"
+  ],
+  "position": 2,
+  "authors": 4
+ },
+ {
+  "year": 2014,
+  "date": "2014-06-30",
+  "kind": "report",
+  "title": "Development of a Cavity Collapse Model of Cavitation Bubbles in Water in One and Two Dimensions using the Finite Volume FLAG Hydrocode at Atmospheric Pressure and 293K (Final Report)",
+  "venue": "Los Alamos National Laboratory report",
+  "doi": "10.2172/1136106",
+  "lead": [
+   "J. D. McHardy"
+  ],
+  "position": 1,
+  "authors": 1
+ }
+]
