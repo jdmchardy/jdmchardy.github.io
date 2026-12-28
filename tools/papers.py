@@ -27,8 +27,7 @@ def authors(p):
     text = ", ".join(names)
     if pos > len(names):
         text += f" … <b>{ME}</b>"
-    text += " and others"
-    return text + f" ({total} authors)" if total > 8 else text
+    return text + " and others"
 
 
 def entry(p):
