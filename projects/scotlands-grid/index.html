@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b2034">
+<title>Scotland’s Grid by James McHardy</title>
+<meta name="description" content="A live map of Scotland’s electricity: what is being made, where the power lines fill up, and what that costs.">
+<link rel="canonical" href="https://jdmchardy.github.io/projects/scotlands-grid/">
+<meta property="og:title" content="Scotland’s Grid">
+<meta property="og:description" content="A live map of Scotland’s electricity: what is being made, where the power lines fill up, and what that costs.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jdmchardy.github.io/projects/scotlands-grid/">
+<meta property="og:image" content="https://jdmchardy.github.io/images/scotlands-grid.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/images/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+<script src="/projects/films.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<div class="band"><header class="wrap bar">
+  <a class="home" href="/">James McHardy</a>
+  <nav aria-label="Main">
+    <a href="/#research">Research</a>
+    <a href="/#projects">Projects</a>
+    <a href="/#background">Background</a>
+    <a href="/papers/">Papers</a>
+  </nav>
+</header></div>
+<main id="main" class="wrap full tool">
+<h1>Scotland’s Grid</h1>
+<p class="lead">On windy days Scotland makes more electricity than the power lines south can carry, so wind farms are paid to switch off. This site shows where that happens, what it costs and what is being built to fix it.</p>
+<p class="links"><a href="https://jdmchardy.github.io/scotlands-grid/">Visit the site</a><a href="https://github.com/jdmchardy/scotlands-grid">Code on GitHub</a></p>
+
+<figure class="wide">
+  <video src="/images/scotlands-grid/walkthrough.mp4" poster="/images/scotlands-grid/walkthrough.webp" width="1200" height="750" controls muted loop playsinline preload="none" aria-label="A walk through Scotland’s Grid: the yearly cost map, the live map, and a search for one wind farm that ends on its turbines."></video>
+  <figcaption>From the year’s costs, to the evening it was filmed, to one wind farm and its turbines. Filmed on 28 December 2026.</figcaption>
+</figure>
+
+<section>
+<h2>What it shows</h2>
+<p>Choose any picture to see it larger.</p>
+<div class="feature">
+  <div>
+    <h3>Where the lines fill up</h3>
+    <p>Power heading south passes up to four limits. The orange lines are the ones that cross a full limit, drawn thicker where it costs more.</p>
+    <p>Each limit has its own cost for the last 12 months, and the share of the time it was full.</p>
+  </div>
+  <a class="shot" href="/images/scotlands-grid/year.webp"><img src="/images/scotlands-grid/year.webp" width="1800" height="1125" loading="lazy" alt="A map of Scotland’s power lines with four bottlenecks in orange, and the cost at each one"></a>
+</div>
+<div class="feature">
+  <div>
+    <h3>What is happening now</h3>
+    <p>The same map, for the latest reading: what each power station is making, and which wind farms have been told to turn down.</p>
+    <p>On the evening of this picture, about half of Scotland’s wind power was switched off.</p>
+  </div>
+  <a class="shot" href="/images/scotlands-grid/now.webp"><img src="/images/scotlands-grid/now.webp" width="1800" height="1125" loading="lazy" alt="The live map, with wind farms that are switched off in orange and a list of the largest"></a>
+</div>
+<div class="feature">
+  <div>
+    <h3>What is on the way</h3>
+    <p>The last year is replayed with planned wind farms and power lines added, year by year to 2035. Choose which projects get built, and see how much of their power would get through.</p>
+  </div>
+  <a class="shot" href="/images/scotlands-grid/coming.webp"><img src="/images/scotlands-grid/coming.webp" width="1800" height="1125" loading="lazy" alt="A bar chart of Scottish wind power each year to 2035, split into what gets through and what is held back"></a>
+</div>
+<div class="feature">
+  <div>
+    <h3>Every renewable project</h3>
+    <p>The map covers about 1,900 projects, from first application to running. Search for one to see its dates, its grid connection and, for many wind farms, where each turbine stands.</p>
+  </div>
+  <a class="shot" href="/images/scotlands-grid/site.webp"><img src="/images/scotlands-grid/site.webp" width="1800" height="1125" loading="lazy" alt="Stronelairg wind farm on a relief map, with each of its turbines marked"></a>
+</div>
+<div class="feature">
+  <div>
+    <h3>What you pay for</h3>
+    <p>The price of a unit is split into its parts, from buying the electricity to local wires, using the regulator’s own figures.</p>
+  </div>
+  <a class="shot" href="/images/scotlands-grid/unit.webp"><img src="/images/scotlands-grid/unit.webp" width="1800" height="1125" loading="lazy" alt="The parts of a 32.4p unit of electricity as bars, the largest being buying the electricity"></a>
+</div>
+</section>
+
+<section>
+<h2>How it was built</h2>
+<ol class="steps">
+<li><h3>Gather</h3><p>A Python program collects public data from the grid operator, the electricity market, the regulator and the planning database, each on its own timetable.</p></li>
+<li><h3>Test</h3><p>New data has to pass checks before it is used. If a list has shrunk, or the parts of a price don’t add up, the site keeps what it had and says so.</p></li>
+<li><h3>Work out</h3><p>Each half hour’s cost is shared between the limits that were full, according to which wind farms were switched off. The payments are measured. The cost of replacing the power is an estimate, and labelled as one.</p></li>
+<li><h3>Publish</h3><p>GitHub rebuilds the site every three hours, with nobody at a keyboard. There is no server to run, and it costs nothing to host.</p></li>
+</ol>
+</section>
+
+<section id="access">
+<h2>Using it</h2>
+<p>The site is free and open to everyone, and the code is on GitHub. If you would like something similar for other data or another place, or have spotted a mistake, message me on LinkedIn.</p>
+<p class="links"><a class="ask" href="https://jdmchardy.github.io/scotlands-grid/">Visit the site</a><a href="https://linkedin.com/in/james-mchardy">Message me on LinkedIn</a></p>
+<p class="credit">Power lines © OpenStreetMap contributors, via Overture Maps. Bottleneck data from NESO. Contains OS data © Crown copyright.</p>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <p class="links"><a href="/">Home</a><a href="https://linkedin.com/in/james-mchardy">LinkedIn</a><a href="https://github.com/jdmchardy">GitHub</a></p>
+  </div>
+</footer>
+</body>
+</html>

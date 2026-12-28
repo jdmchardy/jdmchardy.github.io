@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b2034">
+<title>EIA Excavator by James McHardy</title>
+<meta name="description" content="A map that finds what past environmental reports said about Scotland’s historic places, for people planning wind farms and other energy projects.">
+<link rel="canonical" href="https://jdmchardy.github.io/projects/eia-excavator/">
+<meta property="og:title" content="EIA Excavator">
+<meta property="og:description" content="A map that finds what past environmental reports said about Scotland’s historic places, for people planning wind farms and other energy projects.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jdmchardy.github.io/projects/eia-excavator/">
+<meta property="og:image" content="https://jdmchardy.github.io/images/eia-excavator.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/images/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+<script src="/projects/films.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<div class="band"><header class="wrap bar">
+  <a class="home" href="/">James McHardy</a>
+  <nav aria-label="Main">
+    <a href="/#research">Research</a>
+    <a href="/#projects">Projects</a>
+    <a href="/#background">Background</a>
+    <a href="/papers/">Papers</a>
+  </nav>
+</header></div>
+<main id="main" class="wrap full tool">
+<h1>EIA Excavator</h1>
+<p class="lead">Large energy projects in Scotland have to say how they would affect the castles, cairns and listed buildings around them. The answers stay inside each project’s own report. EIA Excavator reads those reports and puts what they said on one map.</p>
+<p class="links"><a href="https://eia-excavator.jdmchardy.workers.dev/">Visit the site</a><a href="https://eia-excavator.jdmchardy.workers.dev/guide">Read its guide</a><a href="#access">Ask for access</a></p>
+
+<figure class="wide">
+  <video src="/images/eia-excavator/walkthrough.mp4" poster="/images/eia-excavator/walkthrough.webp" width="1200" height="750" controls muted loop playsinline preload="none" aria-label="A walk through EIA Excavator. An example site is loaded, its search area is narrowed to 5 km, and a fort beside it is opened to show what past reports said."></video>
+  <figcaption>Loading a site, narrowing the search and opening a monument. The real reports are only shown to people who have signed in, so the developments, ratings and quotes in these pictures are made up. The monuments and maps are real.</figcaption>
+</figure>
+
+<section>
+<h2>What it does</h2>
+<p>Choose any picture to see it larger.</p>
+<div class="feature">
+  <div>
+    <h3>Search around a site</h3>
+    <p>Load a site boundary or a list of turbine positions, and choose how far to look. The map fills with every protected place inside that distance.</p>
+    <p>The list gives the distance and direction to each one, how many past reports cover it, and whether any found a significant effect.</p>
+  </div>
+  <a class="shot" href="/images/eia-excavator/site.webp"><img src="/images/eia-excavator/site.webp" width="1800" height="1125" loading="lazy" alt="A map of Caithness with an example site outlined in red, a 10 km circle round it, and a list of 100 heritage assets beside it"></a>
+</div>
+<div class="feature">
+  <div>
+    <h3>See what past reports said</h3>
+    <p>Open a place to see each report that rated the effect on it, with significant effects first. Each rating comes with the words used, the page number and a link to the planning case.</p>
+    <p>It also shows what Historic Environment Scotland said, and whether it objected to the scheme.</p>
+  </div>
+  <a class="shot" href="/images/eia-excavator/quote.webp"><img src="/images/eia-excavator/quote.webp" width="1800" height="1125" loading="lazy" alt="A fort selected on the map, joined by lines to four made-up developments, with a quoted rating and page number beside it"></a>
+</div>
+<div class="feature">
+  <div>
+    <h3>Start from a development</h3>
+    <p>The same records work the other way round. Choose a wind farm, solar farm or battery site to see every place its reports dealt with.</p>
+    <p>Amber lines mark significant effects and black lines any other rating. Other protected places nearby can be added, to show what a report may have left out.</p>
+  </div>
+  <a class="shot" href="/images/eia-excavator/development.webp"><img src="/images/eia-excavator/development.webp" width="1800" height="1125" loading="lazy" alt="A made-up wind farm with amber and black lines running to the six heritage assets rated in its reports"></a>
+</div>
+<div class="feature">
+  <div>
+    <h3>See where turbines would be visible from</h3>
+    <p>Shading shows how tall a turbine must be before its tip comes into view, out to 15 km. It works from a site or from any monument.</p>
+    <p>It is worked out in the browser from Ordnance Survey heights. Trees and buildings are not counted, so it is a first look.</p>
+  </div>
+  <a class="shot" href="/images/eia-excavator/seen.webp"><img src="/images/eia-excavator/seen.webp" width="1800" height="1125" loading="lazy" alt="The example site with purple shading over the surrounding land, darker where shorter turbines would be visible"></a>
+</div>
+<div class="feature">
+  <div>
+    <h3>Look for lower-risk ground</h3>
+    <p>Each square kilometre of Scotland is graded by its heritage risk to a new wind farm. The grades learn from what reports found at past wind farms: how far away each place was, what kind it was, and how much could be seen from it.</p>
+    <p>National Parks and other protected land can be ruled out. Homes, wind speed and grid connections are not considered.</p>
+  </div>
+  <a class="shot" href="/images/eia-excavator/new-sites.webp"><img src="/images/eia-excavator/new-sites.webp" width="1800" height="1125" loading="lazy" alt="A map of Scotland coloured from low to high heritage risk, with protected land in grey"></a>
+</div>
+<div class="feature">
+  <div>
+    <h3>Check one spot</h3>
+    <p>Choose anywhere on that map to see the monuments most likely to matter there, and the wind farms nearby. In tests on past wind farms, the monument that was affected came first in this list more than half the time.</p>
+  </div>
+  <a class="shot" href="/images/eia-excavator/place.webp"><img src="/images/eia-excavator/place.webp" width="1800" height="1125" loading="lazy" alt="One place selected on the risk map, with the heritage assets most likely to matter listed beside it"></a>
+</div>
+
+<h3 class="sub">Take the evidence away</h3>
+<p>The places, the ratings and the schemes nearby can all be downloaded as spreadsheets. These are a few columns from the evidence file for the example site.</p>
+<div class="sheet" tabindex="0" role="region" aria-label="Part of the evidence file"><table>
+<thead><tr><th>Asset</th><th>To your site</th><th>Past scheme</th><th>Rating</th><th>Significant</th><th>Document</th><th>Page</th></tr></thead>
+<tbody>
+<tr><td>Ring of Castlehill, fort</td><td>438 m</td><td>Example Wind Farm B</td><td>Moderate</td><td>Yes</td><td>Chapter 8: Cultural Heritage</td><td>22</td></tr>
+<tr><td>Ring of Castlehill, fort</td><td>438 m</td><td>Example Wind Farm A</td><td>Minor</td><td>No</td><td>Chapter 9: Cultural Heritage</td><td>14</td></tr>
+<tr><td>Barrock House</td><td>272 m</td><td>Example Wind Farm A</td><td>Negligible</td><td>No</td><td>Chapter 9: Cultural Heritage</td><td>19</td></tr>
+</tbody></table></div>
+<p>Sites, shortlists and notes can be saved too. They stay in your own browser and are never sent anywhere.</p>
+</section>
+
+<section>
+<h2>How it was built</h2>
+<ol class="steps">
+<li><h3>Collect</h3><p>A program checks the planning portals every Monday for new cases and heritage documents, and Historic Environment Scotland for changes to its lists.</p></li>
+<li><h3>Read</h3><p>It pulls ratings out of the tables and text of each report, and matches them to the right monument by reference number, or by name, type and distance.</p></li>
+<li><h3>Check</h3><p>Each rating is then checked by computer against the passage or table row it came from. This is not an archaeologist’s check, which is why the page number is always shown.</p></li>
+<li><h3>Serve</h3><p>The ratings sit in a private database that answers one question at a time, up to a daily limit. The map itself uses only public data.</p></li>
+</ol>
+<p>In December 2026 it held more than 18,000 ratings of about 9,000 places, from 850 reports. The reading and checking are written in Python. The website is plain JavaScript with Leaflet maps, and runs on Cloudflare.</p>
+</section>
+
+<section id="access">
+<h2>Getting access</h2>
+<p>EIA Excavator is open by invitation. To try it, message me on LinkedIn and tell me a little about what you would use it for. The guide is open to everyone.</p>
+<p class="links"><a class="ask" href="https://linkedin.com/in/james-mchardy">Ask for access on LinkedIn</a><a href="https://eia-excavator.jdmchardy.workers.dev/guide">Read the guide</a></p>
+<p class="credit">Maps © OpenStreetMap contributors. Heritage data © Historic Environment Scotland. Contains OS data © Crown copyright and database right 2026. Both are used under the Open Government Licence v3.0.</p>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <p class="links"><a href="/">Home</a><a href="https://linkedin.com/in/james-mchardy">LinkedIn</a><a href="https://github.com/jdmchardy">GitHub</a></p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b2034">
+<title>Shock-wave simulations by James McHardy</title>
+<meta name="description" content="Simulations of shock waves in materials hit by powerful lasers and X-rays, with animations of the results.">
+<link rel="canonical" href="https://jdmchardy.github.io/projects/hydrocodes/">
+<meta property="og:title" content="Shock-wave simulations">
+<meta property="og:description" content="Simulations of shock waves in materials hit by powerful lasers and X-rays, with animations of the results.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jdmchardy.github.io/projects/hydrocodes/">
+<meta property="og:image" content="https://jdmchardy.github.io/images/hydrocodes/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/images/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+<script src="/projects/films.js" defer></script>
+<script src="/projects/hydrocodes/shock.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<div class="band"><header class="wrap bar">
+  <a class="home" href="/">James McHardy</a>
+  <nav aria-label="Main">
+    <a href="/#research">Research</a>
+    <a href="/#projects">Projects</a>
+    <a href="/#background">Background</a>
+    <a href="/papers/">Papers</a>
+  </nav>
+</header></div>
+<main id="main" class="wrap full tool">
+<h1>Shock-wave simulations</h1>
+<p class="lead">A powerful laser can squeeze a sliver of metal to pressures found inside planets, for a few billionths of a second. I write programs, known as hydrocodes, that work out what happens inside it. They help plan an experiment before the day, and explain the measurements afterwards.</p>
+<p class="links"><a href="#one">Along one line</a><a href="#two">In two dimensions</a><a href="#three">When it breaks apart</a><a href="#access">Ask for access</a></p>
+
+<section id="one">
+<h2>TRACE: along one line</h2>
+<p>TRACE follows a shock wave straight through a stack of layers. Here a film of plastic on titanium, together about as thick as a human hair, is pushed from the left. Try one hard push, then the same push in two steps.</p>
+<figure class="wide" id="shock" data-runs="/projects/hydrocodes/shock.json">
+  <img class="still" src="/images/hydrocodes/trace-xt.webp" width="1700" height="1367" alt="Pressure in the target against distance and time, from TRACE. The second shock catches up with the first near the titanium">
+  <div class="live" hidden>
+    <div class="choices">
+      <fieldset><legend>Push</legend><label><input type="radio" name="shock-drive" value="one"> One push</label><label><input type="radio" name="shock-drive" value="two" checked> Two steps</label></fieldset>
+      <fieldset><legend>Show</legend><label><input type="radio" name="shock-field" value="P" checked> Pressure</label><label><input type="radio" name="shock-field" value="T"> Temperature</label></fieldset>
+    </div>
+    <canvas id="shock-canvas" role="img" aria-label="Above, pressure or temperature through the target at one moment. Below, the same for the whole run, with time going up."></canvas>
+    <div class="player"><button type="button" id="shock-play">Play</button><input type="range" id="shock-time" min="0" value="0" aria-label="Time"><output id="shock-readout" for="shock-time"></output></div>
+  </div>
+  <figcaption>The top graph is the target at one moment. The lower map is the whole run, with time going up, and sloping bands are waves on the move. The dot follows one point in the plastic, 40 µm in. Both pushes end at 25 GPa, and either way the point reaches 42 to 43 GPa when the wave bounces back off the titanium. In two steps it ends up about 1,500 K cooler, because squeezing in stages heats it less.</figcaption>
+</figure>
+<div class="feature">
+  <div>
+    <h3>It runs in a browser</h3>
+    <p>Build a target from a library of materials, choose the laser, X-ray or pressure pulse, and TRACE predicts when the shock will reach each layer before you run anything.</p>
+  </div>
+  <a class="shot" href="/images/hydrocodes/trace-build.webp"><img src="/images/hydrocodes/trace-build.webp" width="1700" height="1249" loading="lazy" alt="TRACE’s build screen, with a two-layer target of Kapton and titanium and the predicted shock times"></a>
+</div>
+<div class="feature">
+  <div>
+    <h3>Then explore the result</h3>
+    <p>A run like this takes a few seconds. The results screen shows how pressure, density, temperature and speed change through the target, and compares them with measurements.</p>
+  </div>
+  <a class="shot" href="/images/hydrocodes/trace-xt.webp"><img src="/images/hydrocodes/trace-xt.webp" width="1700" height="1367" loading="lazy" alt="TRACE’s results screen, with a map of pressure against distance and time"></a>
+</div>
+</section>
+
+<section id="two">
+<h2>In two dimensions</h2>
+<p>A real laser spot has an edge, and the pressure leaks away there. The two-dimensional code shows how long the middle of the target stays unaffected, which is how long a measurement there can be trusted.</p>
+<figure class="wide">
+  <video src="/images/hydrocodes/spot.mp4" poster="/images/hydrocodes/spot.webp" width="1202" height="776" controls muted loop playsinline preload="none" aria-label="A simulation of plastic and titanium layers pushed down by 50 GPa over a round spot. A shock runs through both, then the layers bulge out and the titanium starts to split."></video>
+  <figcaption>The same plastic (Kapton) and titanium, pushed at 50 GPa over a spot a quarter of a millimetre wide. The shock leaves the back of the titanium just before 9 ns. The pale band that then opens inside it, in the lower panel, is metal being pulled apart.</figcaption>
+</figure>
+</section>
+
+<section id="three">
+<h2>When it breaks apart</h2>
+<p>A grid of cells copes badly with metal that melts and sprays. A third code uses thousands of particles instead, which are free to separate.</p>
+<figure class="wide">
+  <video src="/images/hydrocodes/foil.mp4" poster="/images/hydrocodes/foil.webp" width="1200" height="656" controls muted loop playsinline preload="none" aria-label="A simulation of a thin tantalum foil heated from below by an X-ray pulse. The heated metal melts and flies off downwards while the rest of the foil bulges upwards."></video>
+  <figcaption>A foil of tantalum 7 µm thick, heated from below by one X-ray pulse. The hot side melts and flies off, and the rest bulges the other way. This is a quick, coarse run, so the number and size of the pieces are not a prediction.</figcaption>
+</figure>
+</section>
+
+<section>
+<h2>How they were built</h2>
+<ul class="steps">
+<li><h3>Physics</h3><p>Each code solves the equations for mass, momentum and energy, with measured data for how each material responds. They cover melting, splitting, heat flow, and laser and X-ray pulses.</p></li>
+<li><h3>Speed</h3><p>They are written in Python with NumPy. The two-dimensional code is compiled as it runs with Numba, so it finishes in minutes on a laptop.</p></li>
+<li><h3>Checks</h3><p>Hundreds of automatic tests compare the codes with problems that have an exact answer. On problems both can solve, the one- and two-dimensional codes agree to about 0.1%.</p></li>
+</ul>
+</section>
+
+<section id="access">
+<h2>Getting access</h2>
+<p>The codes aren’t public at the moment. If you would like to use one, or have a target you would like simulated, message me on LinkedIn.</p>
+<p class="links"><a class="ask" href="https://linkedin.com/in/james-mchardy">Ask about the codes on LinkedIn</a></p>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <p class="links"><a href="/">Home</a><a href="https://linkedin.com/in/james-mchardy">LinkedIn</a><a href="https://github.com/jdmchardy">GitHub</a></p>
+  </div>
+</footer>
+</body>
+</html>
