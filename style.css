@@ -124,7 +124,15 @@ h3 { font-size: 1.16rem; }
 
 .plain { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem var(--gap); margin-top: 1.6rem; }
 .plain p { margin-top: 0.35rem; }
+.pair { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 2.6rem; }
+.pair p { max-width: 48ch; }
 .sub { margin-top: 3.2rem; font-size: 1.4rem; }
+
+/* The simulation on the home page */
+.showing { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); gap: 1rem var(--gap); align-items: center; margin-top: 1.4rem; }
+.showing video { display: block; width: 100%; height: auto; border-radius: 4px; background: var(--navy); }
+.showing h3 { font-size: 1.5rem; }
+.showing p { margin-top: 0.5rem; }
 .sub + p { margin-top: 0.5rem; max-width: 62ch; }
 .links { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; }
 
@@ -171,7 +179,7 @@ main > .year.year { display: grid; grid-template-columns: 11rem minmax(0, 1fr); 
 
 @media (max-width: 44rem) {
   .bar nav { margin-left: 0; gap: 0.25rem 1rem; font-size: 0.94rem; }
-  .squeeze .wrap, .about, .about:has(.photo:not([hidden])), .doing, .plain, .sites, .sites .main { grid-template-columns: minmax(0, 1fr); }
+  .squeeze .wrap, .about, .about:has(.photo:not([hidden])), .doing, .plain, .sites, .sites .main, .showing { grid-template-columns: minmax(0, 1fr); }
   .photo { max-width: 15rem; order: -1; }
   .papers li, .past > div, main > .year.year { grid-template-columns: minmax(0, 1fr); gap: 0.2rem; }
   .year h2 { padding: 0 0 0.6rem; }

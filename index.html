@@ -16,6 +16,7 @@
 <link rel="icon" href="/images/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/style.css">
 <script src="/rings.js" defer></script>
+<script src="/projects/films.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to the content</a>
@@ -190,7 +191,16 @@
     <p class="more"><a href="/papers/">All papers, reports and thesis</a></p>
 
     <h3 class="sub">Research software</h3>
-    <div class="plain">
+    <div class="showing">
+      <video src="/images/hydrocodes/shock.mp4" poster="/images/hydrocodes/shock.webp" width="1200" height="630" controls muted loop playsinline preload="none" aria-label="A simulation seen from the side. A push on the top of a plastic layer sends a shock wave down through it and into titanium. When the push stops, both layers bulge downwards and the titanium is stretched."></video>
+      <div>
+        <h3>Shock-wave simulations</h3>
+        <p>TRACE and its two-dimensional companion follow shock waves driven through layered targets by lasers or X-rays, to plan experiments and interpret them.</p>
+        <p>Here a push of 50&nbsp;GPa, lasting ten billionths of a second, dents a film about as thick as a hair. Once the push ends, the titanium is stretched until it starts to split.</p>
+        <p class="links"><a href="/projects/hydrocodes/">Find out more</a></p>
+      </div>
+    </div>
+    <div class="plain pair">
       <div>
         <h3>SPINEL</h3>
         <p>Predicts how uneven stress shifts and broadens the lines in an X-ray diffraction pattern.</p>
@@ -200,11 +210,6 @@
         <h3>batch-fit</h3>
         <p>Fits the peaks in many X-ray diffraction profiles together, instead of one at a time.</p>
         <p class="links"><a href="https://github.com/jdmchardy/batch-fit">Code on GitHub</a></p>
-      </div>
-      <div>
-        <h3>TRACE and its 2D companion</h3>
-        <p>Simulate shock waves driven through layered targets by lasers or X-rays, to plan experiments and interpret them. See the results move, and how to ask for access.</p>
-        <p class="links"><a href="/projects/hydrocodes/">Find out more</a></p>
       </div>
     </div>
   </section>
