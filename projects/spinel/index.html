@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b2034">
+<title>SPINEL by James McHardy</title>
+<meta name="description" content="Predicts how uneven stress shifts, blurs and splits the lines in an X-ray diffraction pattern.">
+<link rel="canonical" href="https://jdmchardy.github.io/projects/spinel/">
+<meta property="og:title" content="SPINEL">
+<meta property="og:description" content="Predicts how uneven stress shifts, blurs and splits the lines in an X-ray diffraction pattern.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jdmchardy.github.io/projects/spinel/">
+<meta property="og:image" content="https://jdmchardy.github.io/images/spinel/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/images/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+<script src="/projects/spinel/spinel.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<div class="band"><header class="wrap bar">
+  <a class="home" href="/">James McHardy</a>
+  <nav aria-label="Main">
+    <a href="/#research">Research</a>
+    <a href="/#projects">Projects</a>
+    <a href="/#background">Background</a>
+    <a href="/papers/">Papers</a>
+  </nav>
+</header></div>
+<main id="main" class="wrap full tool">
+<h1>SPINEL</h1>
+<p class="lead">Press harder on a crystal from one side than from the others, as most high-pressure experiments do, and its X-ray diffraction lines shift, blur and can even split. That is easy to mistake for a new crystal structure. SPINEL predicts these patterns, so the two can be told apart.</p>
+<p class="links"><a href="https://github.com/jdmchardy/SPINEL_XRD">Code on GitHub</a><a href="https://doi.org/10.1063/5.0328151">Read the paper</a></p>
+
+<figure class="wide playable" id="spinel" data-about="/projects/spinel/strain.json" data-values="/projects/spinel/strain.bin">
+  <img class="still" src="/images/spinel/still.webp" width="1656" height="842" alt="Diffraction rings of gold, unrolled into lines that bend and split under stress, above the pattern they add up to">
+  <div class="live" hidden>
+    <div class="choices">
+      <fieldset><legend>Metal</legend><label><input type="radio" name="spinel-metal" value="gold" checked> Gold</label><label><input type="radio" name="spinel-metal" value="iron"> Iron</label><label><input type="radio" name="spinel-metal" value="tin"> Tin</label></fieldset>
+      <fieldset><legend>Squeezed</legend><label><input type="radio" name="spinel-way" value="across" checked> Across the X-rays</label><label><input type="radio" name="spinel-way" value="along"> Along the X-rays</label></fieldset>
+    </div>
+    <canvas id="spinel-canvas" role="img" aria-label="Above, the diffraction rings unrolled into lines. Below, the pattern they add up to, against the pattern with no stress."></canvas>
+    <div class="player"><button type="button" id="spinel-play">Play</button><input type="range" id="spinel-stress" min="0" value="0" aria-label="Stress"><output id="spinel-readout" for="spinel-stress"></output></div>
+  </div>
+  <figcaption>The top picture is the diffraction rings, unrolled into lines. The lower graph is what they add up to, with the unstressed pattern in grey. Drag the slider to add stress. The lines bend, spread and split, but the crystal structure never changes. Gold is a cubic crystal, this form of iron is hexagonal and tin is tetragonal. SPINEL worked out all the strains shown here.</figcaption>
+</figure>
+
+<section>
+<h2>What it does</h2>
+<div class="feature">
+  <div>
+    <h3>Describe the crystal and the stress</h3>
+    <p>Load a short file or type the values in: the size and shape of the crystal cell, how stiff it is, the stress, and which way the X-rays travel.</p>
+    <p>It covers cubic, hexagonal, tetragonal, orthorhombic and trigonal crystals. Grains that tend to line up one way can be included too.</p>
+  </div>
+  <a class="shot" href="/images/spinel/setup.webp"><img src="/images/spinel/setup.webp" width="1504" height="642" loading="lazy" alt="SPINEL’s settings for gold: reflections, lattice, elastic constants and stress"></a>
+</div>
+<div class="feature">
+  <div>
+    <h3>See what a detector would record</h3>
+    <p>SPINEL works out the strain in every grain that can diffract, then draws the rings and the pattern they add up to. The results can be downloaded as spreadsheets or pattern files.</p>
+  </div>
+  <a class="shot" href="/images/spinel/rings.webp"><img src="/images/spinel/rings.webp" width="886" height="588" loading="lazy" alt="SPINEL’s plot of the diffraction rings of gold against position round the ring, with wavy lines"></a>
+</div>
+<div class="feature">
+  <div>
+    <h3>Match it to a measurement</h3>
+    <p>Lay a measured pattern over the prediction, and SPINEL adjusts the stress and the crystal cell until they agree.</p>
+    <p>This test pattern was made with a stress of 1.30&nbsp;GPa. Starting from a guess of 1.50, SPINEL came back with 1.26. A poor first guess may need running two or three times.</p>
+  </div>
+  <a class="shot" href="/images/spinel/match.webp"><img src="/images/spinel/match.webp" width="886" height="1030" loading="lazy" alt="A made-up measured pattern of gold with SPINEL’s fitted pattern over it, and the small difference between them below"></a>
+</div>
+</section>
+
+<section>
+<h2>How it works</h2>
+<ul class="steps">
+<li><h3>Theory</h3><p>Earlier work showed how uneven stress broadens the lines of cubic crystals. Our paper extends it to crystals with less symmetry, and SPINEL puts it to use.</p></li>
+<li><h3>Program</h3><p>It is written in Python with Streamlit. It runs on your own computer and opens in a web browser.</p></li>
+</ul>
+</section>
+
+<section id="access">
+<h2>Using it</h2>
+<p>The code is on GitHub, with a user guide and example files for gold, iron, molybdenum, cobalt and tin. If you have a question or a pattern that puzzles you, message me on LinkedIn.</p>
+<p class="links"><a class="ask" href="https://github.com/jdmchardy/SPINEL_XRD">Get SPINEL on GitHub</a><a href="https://linkedin.com/in/james-mchardy">Message me on LinkedIn</a></p>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <p class="links"><a href="/">Home</a><a href="https://linkedin.com/in/james-mchardy">LinkedIn</a><a href="https://github.com/jdmchardy">GitHub</a></p>
+  </div>
+</footer>
+</body>
+</html>
