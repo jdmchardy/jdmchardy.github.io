@@ -124,13 +124,14 @@ h3 { font-size: 1.16rem; }
 
 .plain { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem var(--gap); margin-top: 1.6rem; }
 .plain p { margin-top: 0.35rem; }
-.pair { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 2.6rem; }
-.pair p { max-width: 48ch; }
 .sub { margin-top: 3.2rem; font-size: 1.4rem; }
 
 /* The simulation on the home page */
 .showing { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); gap: 1rem var(--gap); align-items: center; margin-top: 1.4rem; }
 .showing video { display: block; width: 100%; height: auto; border-radius: 4px; background: var(--navy); }
+.showing + .showing { margin-top: 2.6rem; }
+.showing .shot { display: block; border: 1px solid var(--line); border-radius: 4px; overflow: hidden; }
+.showing .shot img { width: 100%; }
 .showing h3 { font-size: 1.5rem; }
 .showing p { margin-top: 0.5rem; }
 .sub + p { margin-top: 0.5rem; max-width: 62ch; }
