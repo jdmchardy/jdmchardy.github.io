@@ -42,7 +42,7 @@
 <section id="one">
 <h2>TRACE: along one line</h2>
 <p>TRACE follows a shock wave straight through a stack of layers. Here a film of plastic on titanium, together about as thick as a human hair, is pushed from the left. Try one hard push, then the same push in two steps.</p>
-<figure class="wide" id="shock" data-runs="/projects/hydrocodes/shock.json">
+<figure class="wide" id="shock" data-runs="/projects/hydrocodes/shock.json" data-values="/projects/hydrocodes/shock.bin">
   <img class="still" src="/images/hydrocodes/trace-xt.webp" width="1700" height="1367" alt="Pressure in the target against distance and time, from TRACE. The second shock catches up with the first near the titanium">
   <div class="live" hidden>
     <div class="choices">
@@ -52,7 +52,7 @@
     <canvas id="shock-canvas" role="img" aria-label="Above, pressure or temperature through the target at one moment. Below, the same for the whole run, with time going up."></canvas>
     <div class="player"><button type="button" id="shock-play">Play</button><input type="range" id="shock-time" min="0" value="0" aria-label="Time"><output id="shock-readout" for="shock-time"></output></div>
   </div>
-  <figcaption>The top graph is the target at one moment. The lower map is the whole run, with time going up, and sloping bands are waves on the move. The dot follows one point in the plastic, 40 µm in. Both pushes end at 25 GPa, and either way the point reaches 42 to 43 GPa when the wave bounces back off the titanium. In two steps it ends up about 1,500 K cooler, because squeezing in stages heats it less.</figcaption>
+  <figcaption>The top graph is the target at one moment. The lower map is the whole run, with time going up, and sloping bands are waves on the move. The dot follows one point in the plastic, 40&nbsp;µm in. Both pushes end at 25&nbsp;GPa, and either way the point reaches 42 to 44&nbsp;GPa when the wave bounces back off the titanium. In one push it heats to about 2,500&nbsp;K, but in two steps only to about 1,500&nbsp;K, because squeezing in stages heats it less.</figcaption>
 </figure>
 <div class="feature">
   <div>
@@ -83,8 +83,8 @@
 <h2>Inside a diamond anvil cell</h2>
 <p>In many of my experiments, a sample is squeezed between two diamonds and then heated by an X-ray laser. The film at the top of this page shows one pulse on a copper foil 5&nbsp;µm thick. It sits in salt at 50&nbsp;GPa, about half a million times atmospheric pressure. X-ray lasers can also fire in quick trains, so the heat builds up.</p>
 <figure class="wide">
-  <video src="/images/hydrocodes/cell-train.mp4" poster="/images/hydrocodes/cell-train.webp" width="1200" height="630" controls muted loop playsinline preload="none" aria-label="The same cell over two microseconds. Five X-ray pulses heat the foil one after another, and a graph shows its hottest point stepping up with each."></video>
-  <figcaption>Five weaker pulses, 443 billionths of a second apart, a rate the European XFEL can run at. The foil cools between them but never fully, so each peak is hotter than the last: about 1,200 K after the first and 1,600 K after the fifth. This one follows the flow of heat alone, with the metal held still.</figcaption>
+  <video src="/images/hydrocodes/cell-train.mp4" poster="/images/hydrocodes/cell-train.webp" width="1200" height="630" controls muted loop playsinline preload="none" aria-label="The same cell over 500 billionths of a second. Five X-ray pulses heat the foil one after another. Each sends a pressure wave out through the diamonds, and a graph shows the hottest point stepping up."></video>
+  <figcaption>Five weaker pulses of 25&nbsp;µJ, 100 billionths of a second apart. The foil has little time to cool between them, so each peak is hotter than the last: about 1,200&nbsp;K after the first and 2,200&nbsp;K after the fifth. Each pulse also sends a small pressure wave out through the diamonds. The film slows down after each one to show it.</figcaption>
 </figure>
 </section>
 
